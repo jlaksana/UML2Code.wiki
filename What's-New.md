@@ -2,6 +2,16 @@
 
 Here is the running list of updates to UML2Code. I am constantly maintaining and adding new features so be on the lookout!
 
+## January 1, 2024
+
+MVP beta testing was a success! Many testers liked using UML2Code and would continue using it for future assignments. As part of very popular demand, user accounts have been added. All data from the beta has been reset. Here is a list of what was added:
+- user accounts with your own diagrams
+- verify account and forget password
+- dashboard with all your diagrams
+- naming and renaming your diagrams
+
+Happy New Year! 🎊 🎆 
+
 ## October 2, 2023
 
 - Browsers other than Chrome support
